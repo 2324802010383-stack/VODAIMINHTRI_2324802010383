@@ -1,0 +1,6 @@
+@VODAIMINHTRI_2324802010383_HostAddress = http://localhost:5022
+
+GET {{VODAIMINHTRI_2324802010383_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
